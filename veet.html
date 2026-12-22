@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Mikay 🎀</title>
+  <!-- Prevents Instagram & Messenger from scraping page text as a description -->
+  <meta property="og:title" content="Happy Birthday Mikay 🎀" />
+  <meta name="description" content="&#8203;" />
+  <meta property="og:description" content="&#8203;" />
+
+  <!-- Google Fonts for Coquette Typography -->
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link
+    href="https://googleapis.com"
+    rel="stylesheet"
+  />
+  <!-- Tailwind CSS -->
+  <script src="https://tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            baby: '#FFE4EC',
+            blush: '#FFC2D4',
+            cream: '#FFF9FB',
+            rosegold: '#D48C9C',
+            mauve: '#C06C84',
+            berry: '#6E3B4E',
+          },
+          fontFamily: {
+            script: ['"Dancing Script"', 'cursive'],
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Quicksand"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base Coquette Background & Subtle Polka Texture */
+    body {
+      background-color: #ffe4ec;
+      background-image:
+        radial-gradient(rgba(255, 255, 255, 0.8) 2px, transparent 2px),
+        radial-gradient(rgba(212, 140, 156, 0.14) 2px, transparent 2px);
+      background-size: 36px 36px;
+      background-position: 0 0, 18px 18px;
+      color: #6e3b4e;
+      font-family: 'Quicksand', sans-serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Lace / Scalloped Card Border Effect */
+    .lace-card {
+      background: #fff9fb;
+      border: 3px solid #ffc2d4;
+      box-shadow:
+        0 0 0 6px #fff9fb,
+        0 0 0 9px rgba(212, 140, 156, 0.45),
+        0 18px 40px -12px rgba(192, 108, 132, 0.32);
+      position: relative;
+    }
+
+    .lace-dashed {
+      border: 2px dashed rgba(212, 140, 156, 0.55);
+    }
+
+    /* Coquette Glossy Pill Buttons */
+    .btn-coquette {
+      background: linear-gradient(135deg, #ffd4e1 0%, #ffa9c2 50%, #e68aa6 100%);
+      color: #6e3b4e;
+      border: 2px solid #fff9fb;
+      box-shadow:
+        0 6px 18px rgba(192, 108, 132, 0.32),
+        inset 0 2px 6px rgba(255, 255, 255, 0.85);
+      transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .btn-coquette:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow:
+        0 10px 24px rgba(192, 108, 132, 0.42),
+        inset 0 2px 8px rgba(255, 255, 255, 0.95);
+    }
+
+    .btn-coquette:active {
+      transform: translateY(1px) scale(0.98);
+    }
+
+    /* Floating Background Elements */
+    @keyframes floatUp {
+      0% {
+        transform: translateY(105vh) rotate(0deg) scale(0.8);
+        opacity: 0;
+      }
+      10% {
+        opacity: 0.7;
+      }
+      90% {
+        opacity: 0.6;
+      }
+      100% {
+        transform: translateY(-10vh) rotate(25deg) scale(1.1);
+        opacity: 0;
+      }
+    }
+
+    .bg-floater {
+      position: fixed;
+      pointer-events: none;
+      z-index: 0;
+      animation: floatUp linear infinite;
+    }
+
+    /* Soft Gentle Bobbing */
+    @keyframes bob {
+      0%, 100% {
+        transform: translateY(0px) rotate(-1.5deg);
+      }
+      50% {
+        transform: translateY(-7px) rotate(1.5deg);
+      }
+    }
+
+    .animate-bob {
+      animation: bob 3.2s ease-in-out infinite;
+    }
+
+    /* Candle Flame Flicker */
+    @keyframes flicker {
+      0%, 100% {
+        transform: translateX(-50%) scale(1) rotate(-2deg);
+        opacity: 1;
+      }
+      50% {
+        transform: translateX(-50%) scale(1.12, 0.92) rotate(3deg);
+        opacity: 0.9;
+      }
+    }
+
+    .flame {
+      position: absolute;
+      top: -22px;
+      left: 50%;
+      width: 14px;
+      height: 22px;
+      background: radial-gradient(circle at 50% 70%, #fff7b2 0%, #ffbe55 55%, #ff85a2 100%);
+      border-radius: 50% 50% 50% 50% / 65% 65% 35% 35%;
+      box-shadow: 0 0 12px 4px rgba(255, 200, 110, 0.7);
+      animation: flicker 0.55s ease-in-out infinite alternate;
+      transform-origin: bottom center;
+      transition: all 0.35s ease;
+    }
+
+    .flame.out {
+      opacity: 0;
+      transform: translateX(-50%) scale(0) translateY(-10px);
+    }
+
+    /* Smoke Puff */
+    @keyframes puff {
+      0% {
+        opacity: 0.9;
+        transform: translate(-50%, 0) scale(0.4);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(-50%, -35px) scale(1.8);
+      }
+    }
+
+    .smoke-puff {
+      position: absolute;
+      top: -20px;
+      left: 50%;
+      width: 16px;
+      height: 16px;
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 50%;
+      pointer-events: none;
+      animation: puff 0.9s ease-out forwards;
+    }
+
+    /* Floating Minigame Target */
+    .game-item {
+      position: absolute;
+      cursor: pointer;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      transition: transform 0.15s ease;
+      filter: drop-shadow(0 6px 10px rgba(192, 108, 132, 0.28));
+    }
+
+    .game-item:hover {
+      transform: scale(1.18);
+    }
+
+    .game-item:active {
+      transform: scale(0.85);
+    }
+
+    /* Pop-up Affirmation Text */
+    @keyframes popText {
+      0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(0.7);
+      }
+      30% {
+        transform: translate(-50%, -95%) scale(1.12);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(-50%, -145%) scale(1);
+      }
+    }
+
+    .pop-affirmation {
+      position: absolute;
+      pointer-events: none;
+      font-weight: 700;
+      color: #c06c84;
+      text-shadow: 0 2px 6px #fff, 0 0 10px #ffc2d4;
+      white-space: nowrap;
+      z-index: 30;
+      animation: popText 1.1s ease-out forwards;
+    }
+
+    /* 3D Flip Card Styles for Stage 2: Memory Match */
+    .memory-card {
+      perspective: 900px;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      aspect-ratio: 3 / 4;
+    }
+
+    .memory-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      transition: transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+      transform-style: preserve-3d;
+    }
+
+    .memory-card.flipped .memory-card-inner,
+    .memory-card.matched .memory-card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .memory-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 14px rgba(192, 108, 132, 0.2);
+    }
+
+    .memory-front {
+      background: linear-gradient(145deg, #ffe4ec 0%, #ffc2d4 100%);
+      border: 2.5px solid #fff9fb;
+      outline: 2px dashed rgba(212, 140, 156, 0.55);
+      outline-offset: -5px;
+    }
+
+    .memory-back {
+      background: #fff9fb;
+      border: 2.5px solid #ffc2d4;
+      transform: rotateY(180deg);
+    }
+
+    .memory-card.matched .memory-back {
+      background: #fff0f5;
+      border-color: #d48c9c;
+      box-shadow: 0 0 14px rgba(255, 194, 212, 0.85);
+    }
+
+    /* Stage 3: Pastel Balloon Styles */
+    @keyframes balloonFloat {
+      0% {
+        transform: translateY(420px) translateX(0px) rotate(-3deg);
+      }
+      50% {
+        transform: translateY(180px) translateX(12px) rotate(3deg);
+      }
+      100% {
+        transform: translateY(-140px) translateX(-8px) rotate(-2deg);
+      }
+    }
+
+    .balloon-btn {
+      position: absolute;
+      bottom: 0;
+      width: 56px;
+      height: 70px;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      animation: balloonFloat linear forwards;
+      transition: transform 0.12s ease;
+      filter: drop-shadow(0 8px 12px rgba(192, 108, 132, 0.25));
+    }
+
+    .balloon-btn:hover {
+      filter: drop-shadow(0 10px 16px rgba(192, 108, 132, 0.38)) brightness(1.03);
+    }
+
+    .balloon-body {
+      width: 56px;
+      height: 66px;
+      border-radius: 50% 50% 50% 50% / 45% 45% 55% 55%;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #fff9fb;
+    }
+
+    .balloon-body::before {
+      content: '';
+      position: absolute;
+      top: 10px;
+      left: 12px;
+      width: 12px;
+      height: 20px;
+      background: rgba(255, 255, 255, 0.55);
+      border-radius: 50%;
+      transform: rotate(22deg);
+    }
+
+    .balloon-body::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 10px;
+      height: 8px;
+      background: inherit;
+      border-radius: 2px 2px 50% 50%;
+      border-bottom: 1.5px solid #d48c9c;
+    }
+
+    .balloon-string {
+      width: 1.5px;
+      height: 36px;
+      background: linear-gradient(to bottom, #d48c9c, rgba(212, 140, 156, 0.2));
+      margin: 4px auto 0;
+      border-radius: 2px;
+    }
+
+    /* Confetti / Sparkle Burst Particle */
+    @keyframes burst {
+      0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(0.5);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) rotate(var(--rot)) scale(1.1);
+      }
+    }
+
+    .particle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 100;
+      animation: burst 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Screen Transition */
+    .screen {
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+
+    .screen.hidden-screen {
+      display: none;
+      opacity: 0;
+      transform: scale(0.96);
+    }
+
+    .screen.active-screen {
+      display: flex;
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #ffe4ec;
+      border-radius: 10px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #f0b2c2;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-center p-4 sm:p-6 relative">
+  <!-- Floating Ambient Background Layer -->
+  <div id="ambient-bg" class="fixed inset-0 overflow-hidden pointer-events-none z-0"></div>
+
+  <!-- Top Sound Toggle Pill -->
+  <div class="fixed top-4 right-4 z-50">
+    <button
+      id="sound-toggle"
+      type="button"
+      class="flex items-center gap-2 px-4 py-2 rounded-full bg-cream/90 backdrop-blur border-2 border-blush text-mauve text-xs sm:text-sm font-semibold shadow-md hover:bg-white transition cursor-pointer"
+      aria-label="Toggle cute chime sound"
+    >
+      <span id="sound-icon">🔔</span>
+      <span id="sound-label">Sound: On</span>
+    </button>
+  </div>
+
+  <!-- Main App Container -->
+  <main class="relative z-10 w-full max-w-2xl mx-auto my-8 flex flex-col items-center">
+
+    <!-- ===================================== -->
+    <!-- WELCOME SCREEN                        -->
+    <!-- ===================================== -->
+    <section
+      id="screen-welcome"
+      class="screen active-screen w-full flex-col items-center text-center"
+    >
+      <div class="lace-card rounded-[2rem] p-8 sm:p-12 w-full max-w-lg animate-bob">
+        <!-- Dainty Coquette SVG Bow at Top -->
+        <div class="flex justify-center -mt-14 sm:-mt-16 mb-3">
+          <svg width="124" height="76" viewBox="0 0 120 75" fill="none" xmlns="http://w3.org" class="drop-shadow-md">
+            <path d="M52 38C44 52 36 62 24 70L34 71L40 62C46 54 52 46 58 40" fill="#F5A9BC" stroke="#FFF9FB" stroke-width="2"/>
+            <path d="M68 38C76 52 84 62 96 70L86 71L80 62C74 54 68 46 62 40" fill="#F5A9BC" stroke="#FFF9FB" stroke-width="2"/>
+            <path d="M56 34C40 14 14 12 12 28C10 44 36 48 56 36Z" fill="#FFC2D4" stroke="#D48C9C" stroke-width="2.2"/>
+            <path d="M50 34C38 22 22 22 22 29C22 36 36 39 50 35Z" fill="#FFE4EC"/>
+            <path d="M64 34C80 14 106 12 108 28C110 44 84 48 64 36Z" fill="#FFC2D4" stroke="#D48C9C" stroke-width="2.2"/>
+            <path d="M70 34C82 22 98 22 98 29C98 36 84 39 70 35Z" fill="#FFE4EC"/>
+            <ellipse cx="60" cy="35" rx="10" ry="9" fill="#F49FB3" stroke="#D48C9C" stroke-width="2.2"/>
+            <ellipse cx="58" cy="33" rx="3" ry="2.2" fill="#FFF9FB" opacity="0.8"/>
+          </svg>
+        </div>
+
+        <p class="uppercase tracking-[0.25em] text-xs font-semibold text-rosegold mb-2">
+          ✦ special delivery ✦
+        </p>
+
+        <h1 class="font-serif font-semibold text-4xl sm:text-5xl text-mauve leading-tight mb-3 drop-shadow-sm">
+          Happy Birthday, Mikay <span class="inline-block">🎀</span>
+        </h1>
+
+        <div class="flex items-center justify-center gap-3 my-4 text-blush">
+          <span class="h-[1px] w-12 bg-blush"></span>
+          <span class="text-xs text-rosegold">● ● ●</span>
+          <span class="h-[1px] w-12 bg-blush"></span>
+        </div>
+
+        <button
+          id="btn-start"
+          type="button"
+          class="btn-coquette px-9 py-4 rounded-full text-base sm:text-lg font-bold tracking-wide inline-flex items-center gap-2 cursor-pointer mt-2"
+        >
+          <span>Open Your Gift ✨</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- STAGE 1: CATCH THE BOWS & HEARTS      -->
+    <!-- ===================================== -->
+    <section
+      id="screen-game"
+      class="screen hidden-screen w-full flex-col items-center"
+    >
+      <div class="lace-card rounded-[2rem] p-5 sm:p-7 w-full">
+        <div class="text-center mb-4">
+          <p class="uppercase tracking-[0.2em] text-xs font-semibold text-rosegold mb-1">
+            ✦ Stage 1 of 4 ✦
+          </p>
+          <h2 class="font-serif font-semibold text-3xl sm:text-4xl text-mauve mb-4">
+            Catch the Bows &amp; Hearts
+          </h2>
+
+          <!-- Progress Bar -->
+          <div class="w-full max-w-md mx-auto">
+            <div class="flex justify-between items-center text-xs font-bold text-mauve mb-1.5 px-1">
+              <span>Birthday Love Meter</span>
+              <span id="meter-text">0 / 15</span>
+            </div>
+            <div class="w-full h-5 bg-baby rounded-full p-1 border-2 border-blush shadow-inner overflow-hidden">
+              <div
+                id="meter-fill"
+                class="h-full w-0 rounded-full transition-all duration-300 ease-out"
+                style="background: linear-gradient(90deg, #ffc2d4 0%, #f49fb3 50%, #c06c84 100%);"
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Play Area -->
+        <div
+          id="game-arena"
+          class="relative w-full h-[350px] sm:h-[390px] rounded-3xl lace-dashed bg-white/60 overflow-hidden shadow-inner"
+        ></div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- STAGE 2: MEMORY MATCH (4x2)           -->
+    <!-- ===================================== -->
+    <section
+      id="screen-memory"
+      class="screen hidden-screen w-full flex-col items-center text-center"
+    >
+      <div class="lace-card rounded-[2rem] p-6 sm:p-8 w-full max-w-lg">
+        <p class="uppercase tracking-[0.2em] text-xs font-semibold text-rosegold mb-1">
+          ✦ Stage 2 of 4 ✦
+        </p>
+        <h2 class="font-serif font-semibold text-3xl sm:text-4xl text-mauve mb-5">
+          Coquette Memory Match
+        </h2>
+
+        <!-- 4x2 Memory Card Grid -->
+        <div
+          id="memory-grid"
+          class="grid grid-cols-4 gap-2.5 sm:gap-3.5 w-full max-w-md mx-auto mb-6"
+        ></div>
+
+        <!-- Completion Message & Continue Button -->
+        <div id="memory-win" class="hidden flex-col items-center gap-4 mt-2">
+          <div class="bg-baby/80 border border-blush rounded-2xl px-5 py-3 text-sm font-semibold text-mauve shadow-sm">
+            Every match reminds me how wonderful you are! 💖
+          </div>
+          <button
+            id="btn-to-balloons"
+            type="button"
+            class="btn-coquette px-8 py-3.5 rounded-full text-sm sm:text-base font-bold inline-flex items-center gap-2 cursor-pointer"
+          >
+            <span>Next Surprise 🎈</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- STAGE 3: POP THE PASTEL BALLOONS      -->
+    <!-- ===================================== -->
+    <section
+      id="screen-balloons"
+      class="screen hidden-screen w-full flex-col items-center"
+    >
+      <div class="lace-card rounded-[2rem] p-5 sm:p-7 w-full">
+        <div class="text-center mb-4">
+          <p class="uppercase tracking-[0.2em] text-xs font-semibold text-rosegold mb-1">
+            ✦ Stage 3 of 4 ✦
+          </p>
+          <h2 class="font-serif font-semibold text-3xl sm:text-4xl text-mauve mb-3">
+            Pop the Pastel Balloons
+          </h2>
+          <div class="inline-flex items-center gap-2 bg-baby/90 border-2 border-blush px-5 py-1.5 rounded-full text-xs sm:text-sm font-bold text-mauve shadow-sm">
+            <span>🎈</span>
+            <span id="balloon-count">0 / 10</span>
+          </div>
+        </div>
+
+        <!-- Floating Balloons Arena -->
+        <div
+          id="balloon-arena"
+          class="relative w-full h-[350px] sm:h-[390px] rounded-3xl lace-dashed bg-white/60 overflow-hidden shadow-inner"
+        ></div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- STAGE 4: MAKE A WISH & BLOW CANDLES   -->
+    <!-- ===================================== -->
+    <section
+      id="screen-cake"
+      class="screen hidden-screen w-full flex-col items-center text-center"
+    >
+      <div class="lace-card rounded-[2rem] p-7 sm:p-10 w-full max-w-lg">
+        <p class="uppercase tracking-[0.2em] text-xs font-semibold text-rosegold mb-1">
+          ✦ Stage 4 of 4 ✦
+        </p>
+        <h2 class="font-serif font-semibold text-3xl sm:text-4xl text-mauve mb-6">
+          Make a Wish, Mikay!
+        </h2>
+        <p id="cake-instruction" class="text-sm text-berry/85 mb-6">
+          Tap each candle or click the button below to blow them out ✨
+        </p>
+
+        <!-- Cute Pastel Coquette Tiered Cake -->
+        <div class="relative flex flex-col items-center justify-end h-56 mt-2 mb-6 select-none">
+          <!-- Candles Row -->
+          <div class="flex items-end justify-center gap-6 mb-[-6px] z-20 relative">
+            <button
+              type="button"
+              data-candle="0"
+              class="candle-btn relative w-4 h-12 rounded-t-full cursor-pointer focus:outline-none transition hover:scale-105"
+              style="background: repeating-linear-gradient(-45deg, #fff9fb, #fff9fb 5px, #ffc2d4 5px, #ffc2d4 10px); border: 1.5px solid #d48c9c;"
+              aria-label="Blow out candle 1"
+            >
+              <span class="flame"></span>
+            </button>
+            <button
+              type="button"
+              data-candle="1"
+              class="candle-btn relative w-4 h-14 rounded-t-full cursor-pointer focus:outline-none transition hover:scale-105"
+              style="background: repeating-linear-gradient(-45deg, #ffe4ec, #ffe4ec 5px, #f49fb3 5px, #f49fb3 10px); border: 1.5px solid #d48c9c;"
+              aria-label="Blow out candle 2"
+            >
+              <span class="flame"></span>
+            </button>
+            <button
+              type="button"
+              data-candle="2"
+              class="candle-btn relative w-4 h-12 rounded-t-full cursor-pointer focus:outline-none transition hover:scale-105"
+              style="background: repeating-linear-gradient(-45deg, #fff9fb, #fff9fb 5px, #ffc2d4 5px, #ffc2d4 10px); border: 1.5px solid #d48c9c;"
+              aria-label="Blow out candle 3"
+            >
+              <span class="flame"></span>
+            </button>
+          </div>
+
+          <!-- Top Tier -->
+          <div class="relative w-40 h-14 rounded-t-2xl bg-baby border-2 border-rosegold/60 z-10 flex items-center justify-center shadow-sm overflow-hidden">
+            <div class="absolute top-0 left-0 right-0 h-5 flex">
+              <span class="flex-1 bg-cream rounded-b-full border-b border-blush"></span>
+              <span class="flex-1 bg-cream rounded-b-full border-b border-blush h-7"></span>
+              <span class="flex-1 bg-cream rounded-b-full border-b border-blush h-5"></span>
+              <span class="flex-1 bg-cream rounded-b-full border-b border-blush h-8"></span>
+              <span class="flex-1 bg-cream rounded-b-full border-b border-blush h-5"></span>
+            </div>
+            <span class="mt-4 text-sm">🎀</span>
+          </div>
+
+          <!-- Bottom Tier -->
+          <div class="relative w-56 h-20 rounded-t-xl rounded-b-lg bg-blush border-2 border-rosegold/60 flex items-center justify-center shadow-md overflow-hidden">
+            <div class="absolute top-1 left-2 right-2 flex justify-between text-[9px] text-white drop-shadow-sm">
+              <span>●</span><span>●</span><span>●</span><span>●</span><span>●</span><span>●</span><span>●</span><span>●</span><span>●</span>
+            </div>
+            <span class="absolute left-3 bottom-2 text-xs">🎀</span>
+            <span class="font-script text-3xl text-mauve mt-1 drop-shadow-sm">Mikay</span>
+            <span class="absolute right-3 bottom-2 text-xs">🎀</span>
+          </div>
+
+          <!-- Cake Plate -->
+          <div class="w-64 h-4 rounded-full bg-cream border-2 border-blush shadow-md"></div>
+        </div>
+
+        <div class="flex flex-col items-center gap-3">
+          <button
+            id="btn-blow"
+            type="button"
+            class="btn-coquette px-8 py-3.5 rounded-full text-base font-bold inline-flex items-center gap-2 cursor-pointer"
+          >
+            <span>Blow Out Candles</span>
+            <span>💨✨</span>
+          </button>
+
+          <button
+            id="btn-read-letter"
+            type="button"
+            class="hidden btn-coquette px-9 py-3.5 rounded-full text-base font-bold items-center gap-2 cursor-pointer animate-bob"
+          >
+            <span>Read Your Letter 💌</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- FINAL BIRTHDAY LETTER REVEAL          -->
+    <!-- ===================================== -->
+    <section
+      id="screen-letter"
+      class="screen hidden-screen w-full flex-col items-center"
+    >
+      <div class="lace-card rounded-[2rem] p-6 sm:p-10 w-full">
+        <div class="flex justify-center -mt-12 sm:-mt-16 mb-2">
+          <svg width="115" height="70" viewBox="0 0 120 75" fill="none" xmlns="http://w3.org" class="drop-shadow-md">
+            <path d="M52 38C44 52 36 62 24 70L34 71L40 62C46 54 52 46 58 40" fill="#F5A9BC" stroke="#FFF9FB" stroke-width="2"/>
+            <path d="M68 38C76 52 84 62 96 70L86 71L80 62C74 54 68 46 62 40" fill="#F5A9BC" stroke="#FFF9FB" stroke-width="2"/>
+            <path d="M56 34C40 14 14 12 12 28C10 44 36 48 56 36Z" fill="#FFC2D4" stroke="#D48C9C" stroke-width="2.2"/>
+            <path d="M50 34C38 22 22 22 22 29C22 36 36 39 50 35Z" fill="#FFE4EC"/>
+            <path d="M64 34C80 14 106 12 108 28C110 44 84 48 64 36Z" fill="#FFC2D4" stroke="#D48C9C" stroke-width="2.2"/>
+            <path d="M70 34C82 22 98 22 98 29C98 36 84 39 70 35Z" fill="#FFE4EC"/>
+            <ellipse cx="60" cy="35" rx="10" ry="9" fill="#F49FB3" stroke="#D48C9C" stroke-width="2.2"/>
+          </svg>
+        </div>
+
+        <div class="text-center mb-6">
+          <p class="uppercase tracking-[0.25em] text-xs font-semibold text-rosegold mb-1">
+            ✦ for the prettiest girl ✦
+          </p>
+          <h2 class="font-serif font-semibold text-4xl sm:text-5xl text-mauve leading-tight">
+            Happy Birthday, Mikay!
+          </h2>
+          <div class="flex items-center justify-center gap-3 mt-3 text-rosegold/70 text-sm">
+            <span>─────</span>
+            <span>🎀</span>
+            <span>─────</span>
+          </div>
+        </div>
+
+        <div class="bg-white/80 rounded-3xl p-5 sm:p-8 lace-dashed mb-6 shadow-sm space-y-4 text-sm sm:text-base text-berry leading-relaxed font-medium">
+          <p class="font-serif italic text-mauve text-xl">Happy birthday, Mikay!</p>
+
+          <p>
+            I'm sorry for not always being open and for not always being the kind of best friend you truly need and deserve. Even when I fall short or get a little quiet, please know that I genuinely appreciate you and care about you so much.
+          </p>
+
+          <p>
+            I hope you continue to grow into someone with such a kind, wonderful attitude, you know... the kind of person who brings warmth wherever she goes. I hope you get everything you've ever wanted, along with all the things you have now and everything you will ever wish for in the future.
+          </p>
+
+          <p>
+            Please don't change a thing about yourself, because you are so beautiful just as you are. And please, never compare yourself to others, because you are so much more than that. You are uniquely you, and no one else will ever be able to replicate that magic.
+          </p>
+
+          <p>
+            Don't spend your precious time getting to know boys who will never become real men. You deserve patience, effort, and real love—and when the time is right, he will come to you.
+          </p>
+
+          <p>
+            I really, really wish you all the best in life. I hope every single problem, worry, and silent battle you might never tell anyone about will be solved and gently fade away. You deserve peaceful days, loud laughs, and soft mornings.
+          </p>
+
+          <p>
+            I'm also so sorry for the late greeting! If I'm being completely honest, I forgot to greet you at exactly 12 a.m. because I got so caught up finishing the reflections I needed to submit. Hehe, sorry!
+          </p>
+
+          <p class="pt-1">
+            Happy birthday again, Mikay. Wishing you the sweetest year ahead. I loaf you so much! 🎀
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+          <button
+            id="btn-hugs"
+            type="button"
+            class="btn-coquette w-full sm:w-auto px-7 py-3.5 rounded-full text-sm sm:text-base font-bold inline-flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>Send Virtual Hugs 🤗</span>
+          </button>
+
+          <button
+            id="btn-replay"
+            type="button"
+            class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-cream border-2 border-blush text-mauve text-sm sm:text-base font-bold shadow-sm hover:bg-white hover:scale-[1.03] transition inline-flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>Replay Surprise ↺</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    /* =============================================
+       1. WEB AUDIO API - SOFT CUTE CHIME SYNTH
+       ============================================= */
+    let soundEnabled = true;
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (AudioContextClass) {
+          audioCtx = new AudioContextClass();
+        }
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playChime(freq = 587.33, type = 'sine', duration = 0.28) {
+      if (!soundEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(freq * 1.15, ctx.currentTime + 0.08);
+        gain.gain.setValueAtTime(0.001, ctx.currentTime);
+        gain.gain.linearRampToValueAtTime(0.08, ctx.currentTime + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + duration);
+      } catch (e) {}
+    }
+
+    function playCelebrationMelody() {
+      const notes = [523.25, 659.25, 783.99, 1046.5];
+      notes.forEach((freq, idx) => {
+        setTimeout(() => playChime(freq, 'sine', 0.35), idx * 110);
+      });
+    }
+
+    const soundToggle = document.getElementById('sound-toggle');
+    const soundIcon = document.getElementById('sound-icon');
+    const soundLabel = document.getElementById('sound-label');
+
+    soundToggle.addEventListener('click', () => {
+      soundEnabled = !soundEnabled;
+      soundIcon.textContent = soundEnabled ? '🔔' : '🔕';
+      soundLabel.textContent = soundEnabled ? 'Sound: On' : 'Sound: Off';
+      if (soundEnabled) playChime(659.25);
+    });
+
+    /* =============================================
+       2. AMBIENT FLOATING BACKGROUND & CONFETTI
+       ============================================= */
+    const ambientBg = document.getElementById('ambient-bg');
+    const floatEmojis = ['🎀', '🌸', '💖', '✨', '🩰', '🌷'];
+
+    function spawnAmbientFloater() {
+      const el = document.createElement('span');
+      el.className = 'bg-floater';
+      el.textContent = floatEmojis[Math.floor(Math.random() * floatEmojis.length)];
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.fontSize = (14 + Math.random() * 16) + 'px';
+      const duration = 10 + Math.random() * 10;
+      el.style.animationDuration = duration + 's';
+      ambientBg.appendChild(el);
+      setTimeout(() => el.remove(), duration * 1000);
+    }
+
+    for (let i = 0; i < 12; i++) {
+      setTimeout(spawnAmbientFloater, i * 600);
+    }
+    setInterval(spawnAmbientFloater, 1400);
+
+    function createBurst(x, y, count = 16) {
+      const burstEmojis = ['🎀', '💖', '✨', '🌸', '💕'];
+      for (let i = 0; i < count; i++) {
+        const p = document.createElement('span');
+        p.className = 'particle text-lg';
+        p.textContent = burstEmojis[Math.floor(Math.random() * burstEmojis.length)];
+        p.style.left = x + 'px';
+        p.style.top = y + 'px';
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.4;
+        const dist = 55 + Math.random() * 95;
+        p.style.setProperty('--tx', Math.cos(angle) * dist + 'px');
+        p.style.setProperty('--ty', Math.sin(angle) * dist + 'px');
+        p.style.setProperty('--rot', (Math.random() * 360 - 180) + 'deg');
+        document.body.appendChild(p);
+        setTimeout(() => p.remove(), 950);
+      }
+    }
+
+    /* =============================================
+       3. SCREEN NAVIGATION HELPER
+       ============================================= */
+    const screens = {
+      welcome: document.getElementById('screen-welcome'),
+      game: document.getElementById('screen-game'),
+      memory: document.getElementById('screen-memory'),
+      balloons: document.getElementById('screen-balloons'),
+      cake: document.getElementById('screen-cake'),
+      letter: document.getElementById('screen-letter'),
+    };
+
+    function showScreen(name) {
+      Object.values(screens).forEach((s) => {
+        s.classList.remove('active-screen');
+        s.classList.add('hidden-screen');
+      });
+      screens[name].classList.remove('hidden-screen');
+      screens[name].classList.add('active-screen');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* =============================================
+       4. STAGE 1: CATCH THE BOWS & HEARTS
+       ============================================= */
+    const gameArena = document.getElementById('game-arena');
+    const meterText = document.getElementById('meter-text');
+    const meterFill = document.getElementById('meter-fill');
+    const catchItems = ['🎀', '💖', '🌸', '🧁', '🩰', '💕'];
+    const affirmations = [
+      'So sweet! 💖',
+      'Prettiest! 🎀',
+      'Love you! ✨',
+      'Cutie! 🌸',
+      'Bestie! 💕',
+      'Queen! 👑',
+    ];
+
+    let catchScore = 0;
+    const targetCatchScore = 15;
+    let catchInterval = null;
+
+    function startStage1() {
+      catchScore = 0;
+      updateCatchMeter();
+      gameArena.innerHTML = '';
+      clearInterval(catchInterval);
+
+      for (let i = 0; i < 4; i++) spawnCatchItem();
+      catchInterval = setInterval(() => {
+        if (gameArena.children.length < 7) spawnCatchItem();
+      }, 650);
+    }
+
+    function updateCatchMeter() {
+      meterText.textContent = `${catchScore} / ${targetCatchScore}`;
+      meterFill.style.width = `${Math.min(100, (catchScore / targetCatchScore) * 100)}%`;
+    }
+
+    function spawnCatchItem() {
+      const item = document.createElement('button');
+      item.type = 'button';
+      item.className = 'game-item text-3xl sm:text-4xl p-2 focus:outline-none';
+      item.textContent = catchItems[Math.floor(Math.random() * catchItems.length)];
+
+      const maxX = Math.max(40, gameArena.clientWidth - 65);
+      const maxY = Math.max(40, gameArena.clientHeight - 65);
+      item.style.left = (15 + Math.random() * (maxX - 15)) + 'px';
+      item.style.top = (15 + Math.random() * (maxY - 15)) + 'px';
+
+      const removeTimer = setTimeout(() => {
+        if (item.parentNode) item.remove();
+      }, 2400);
+
+      item.addEventListener('click', (e) => {
+        clearTimeout(removeTimer);
+        if (item.dataset.caught) return;
+        item.dataset.caught = 'true';
+
+        catchScore++;
+        updateCatchMeter();
+        playChime(520 + catchScore * 25);
+
+        const rect = gameArena.getBoundingClientRect();
+        const pop = document.createElement('span');
+        pop.className = 'pop-affirmation text-sm sm:text-base';
+        pop.textContent = affirmations[Math.floor(Math.random() * affirmations.length)];
+        pop.style.left = (e.clientX - rect.left) + 'px';
+        pop.style.top = (e.clientY - rect.top) + 'px';
+        gameArena.appendChild(pop);
+        setTimeout(() => pop.remove(), 1100);
+
+        createBurst(e.clientX, e.clientY, 8);
+        item.remove();
+
+        if (catchScore >= targetCatchScore) {
+          clearInterval(catchInterval);
+          playCelebrationMelody();
+          setTimeout(() => {
+            initMemoryGame();
+            showScreen('memory');
+          }, 650);
+        } else {
+          spawnCatchItem();
+        }
+      });
+
+      gameArena.appendChild(item);
+    }
+
+    /* =============================================
+       5. STAGE 2: COQUETTE MEMORY MATCH (4x2)
+       ============================================= */
+    const memoryGrid = document.getElementById('memory-grid');
+    const memoryWin = document.getElementById('memory-win');
+    const memorySymbols = ['🎀', '🧁', '🩰', '🌸'];
+    let flippedCards = [];
+    let matchedPairs = 0;
+    let lockBoard = false;
+
+    function initMemoryGame() {
+      memoryGrid.innerHTML = '';
+      memoryWin.classList.add('hidden');
+      memoryWin.classList.remove('flex');
+      flippedCards = [];
+      matchedPairs = 0;
+      lockBoard = false;
+
+      const deck = [...memorySymbols, ...memorySymbols].sort(() => Math.random() - 0.5);
+
+      deck.forEach((symbol) => {
+        const card = document.createElement('div');
+        card.className = 'memory-card';
+        card.dataset.symbol = symbol;
+        card.innerHTML = `
+          <div class="memory-card-inner">
+            <div class="memory-face memory-front text-2xl text-mauve">🎀</div>
+            <div class="memory-face memory-back text-3xl sm:text-4xl">${symbol}</div>
+          </div>
+        `;
+
+        card.addEventListener('click', () => {
+          if (lockBoard || card.classList.contains('flipped') || card.classList.contains('matched')) return;
+
+          playChime(587.33);
+          card.classList.add('flipped');
+          flippedCards.push(card);
+
+          if (flippedCards.length === 2) {
+            lockBoard = true;
+            const [first, second] = flippedCards;
+            if (first.dataset.symbol === second.dataset.symbol) {
+              first.classList.add('matched');
+              second.classList.add('matched');
+              matchedPairs++;
+              flippedCards = [];
+              lockBoard = false;
+              playChime(783.99);
+
+              const rect = second.getBoundingClientRect();
+              createBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 10);
+
+              if (matchedPairs === memorySymbols.length) {
+                playCelebrationMelody();
+                memoryWin.classList.remove('hidden');
+                memoryWin.classList.add('flex');
+              }
+            } else {
+              setTimeout(() => {
+                first.classList.remove('flipped');
+                second.classList.remove('flipped');
+                flippedCards = [];
+                lockBoard = false;
+              }, 750);
+            }
+          }
+        });
+
+        memoryGrid.appendChild(card);
+      });
+    }
+
+    /* =============================================
+       6. STAGE 3: POP THE PASTEL BALLOONS
+       ============================================= */
+    const balloonArena = document.getElementById('balloon-arena');
+    const balloonCountEl = document.getElementById('balloon-count');
+    const balloonColors = [
+      'linear-gradient(135deg, #ffd4e1, #ff9ebb)',
+      'linear-gradient(135deg, #ffe9f0, #ffc2d4)',
+      'linear-gradient(135deg, #f8d5e5, #e295b3)',
+      'linear-gradient(135deg, #fff0f5, #f5a9bc)',
+    ];
+    let poppedCount = 0;
+    const targetBalloons = 10;
+    let balloonInterval = null;
+
+    function startBalloons() {
+      poppedCount = 0;
+      balloonCountEl.textContent = `0 / ${targetBalloons}`;
+      balloonArena.innerHTML = '';
+      clearInterval(balloonInterval);
+
+      spawnBalloon();
+      balloonInterval = setInterval(spawnBalloon, 750);
+    }
+
+    function spawnBalloon() {
+      if (poppedCount >= targetBalloons) return;
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'balloon-btn focus:outline-none';
+
+      const maxLeft = Math.max(30, balloonArena.clientWidth - 75);
+      btn.style.left = (15 + Math.random() * (maxLeft - 15)) + 'px';
+      const duration = 4.2 + Math.random() * 2.2;
+      btn.style.animationDuration = duration + 's';
+
+      const bg = balloonColors[Math.floor(Math.random() * balloonColors.length)];
+      btn.innerHTML = `
+        <div class="balloon-body" style="background: ${bg};">
+          <span class="text-sm">🎀</span>
+        </div>
+        <div class="balloon-string"></div>
+      `;
+
+      const cleanup = setTimeout(() => {
+        if (btn.parentNode) btn.remove();
+      }, duration * 1000);
+
+      btn.addEventListener('click', (e) => {
+        clearTimeout(cleanup);
+        if (btn.dataset.popped) return;
+        btn.dataset.popped = 'true';
+
+        poppedCount++;
+        balloonCountEl.textContent = `${poppedCount} / ${targetBalloons}`;
+        playChime(659.25 + poppedCount * 20, 'triangle', 0.2);
+        createBurst(e.clientX, e.clientY, 12);
+        btn.remove();
+
+        if (poppedCount >= targetBalloons) {
+          clearInterval(balloonInterval);
+          playCelebrationMelody();
+          setTimeout(() => {
+            resetCandles();
+            showScreen('cake');
+          }, 650);
+        }
+      });
+
+      balloonArena.appendChild(btn);
+    }
+
+    /* =============================================
+       7. STAGE 4: MAKE A WISH & BLOW CANDLES
+       ============================================= */
+    const candleBtns = document.querySelectorAll('.candle-btn');
+    const btnBlow = document.getElementById('btn-blow');
+    const btnReadLetter = document.getElementById('btn-read-letter');
+    const cakeInstruction = document.getElementById('cake-instruction');
+
+    function blowCandle(btn) {
+      const flame = btn.querySelector('.flame');
+      if (!flame || flame.classList.contains('out')) return;
+
+      flame.classList.add('out');
+      playChime(440, 'sine', 0.35);
+
+      const smoke = document.createElement('span');
+      smoke.className = 'smoke-puff';
+      btn.appendChild(smoke);
+      setTimeout(() => smoke.remove(), 950);
+
+      const allOut = Array.from(candleBtns).every((c) =>
+        c.querySelector('.flame').classList.contains('out')
+      );
+
+      if (allOut) {
+        btnBlow.classList.add('hidden');
+        btnReadLetter.classList.remove('hidden');
+        btnReadLetter.classList.add('inline-flex');
+        cakeInstruction.textContent = 'Yay!! May all your wishes come true, Mikay! 🎉💖';
+        playCelebrationMelody();
+        const rect = btn.getBoundingClientRect();
+        createBurst(rect.left, rect.top, 26);
+      }
+    }
+
+    function resetCandles() {
+      candleBtns.forEach((btn) => {
+        btn.querySelector('.flame').classList.remove('out');
+      });
+      btnBlow.classList.remove('hidden');
+      btnReadLetter.classList.add('hidden');
+      btnReadLetter.classList.remove('inline-flex');
+      cakeInstruction.textContent = 'Tap each candle or click the button below to blow them out ✨';
+    }
+
+    candleBtns.forEach((btn) => {
+      btn.addEventListener('click', () => blowCandle(btn));
+    });
+
+    btnBlow.addEventListener('click', () => {
+      candleBtns.forEach((btn, i) => {
+        setTimeout(() => blowCandle(btn), i * 180);
+      });
+    });
+
+    /* =============================================
+       8. BUTTON EVENT LISTENERS
+       ============================================= */
+    document.getElementById('btn-start').addEventListener('click', (e) => {
+      playChime(659.25);
+      createBurst(e.clientX, e.clientY, 18);
+      startStage1();
+      showScreen('game');
+    });
+
+    document.getElementById('btn-to-balloons').addEventListener('click', (e) => {
+      playChime(659.25);
+      createBurst(e.clientX, e.clientY, 16);
+      startBalloons();
+      showScreen('balloons');
+    });
+
+    btnReadLetter.addEventListener('click', (e) => {
+      playCelebrationMelody();
+      createBurst(e.clientX, e.clientY, 28);
+      showScreen('letter');
+    });
+
+    document.getElementById('btn-hugs').addEventListener('click', (e) => {
+      playCelebrationMelody();
+      createBurst(e.clientX, e.clientY, 32);
+      setTimeout(() => createBurst(window.innerWidth * 0.3, window.innerHeight * 0.4, 20), 200);
+      setTimeout(() => createBurst(window.innerWidth * 0.7, window.innerHeight * 0.4, 20), 350);
+    });
+
+    document.getElementById('btn-replay').addEventListener('click', () => {
+      playChime(587.33);
+      showScreen('welcome');
+    });
+  </script>
+</body>
+</html>
